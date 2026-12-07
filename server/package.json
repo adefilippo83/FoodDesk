@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@fastify/cookie": "^11.1.5",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/rate-limit": "^11.3.0",
     "@fastify/static": "^10.1.12",
     "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/pdfkit": "^0.17.7",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.15",
